@@ -1,538 +1,5 @@
 [
   {
-    "id": "wh-202611301300",
-    "title": "Bomsori Kim violin; Kevin Chen piano",
-    "subtitle": "Fauré, Paderewski and Szymanowski",
-    "venue": "Wigmore Hall",
-    "date": "2026-11-30",
-    "time": "13:00",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Ignacy Jan Paderewski",
-        "work": "Violin Sonata in A minor Op. 13"
-      },
-      {
-        "composer": "Karol Szymanowski",
-        "work": "The Fountain of Arethusa"
-      },
-      {
-        "composer": "Gabriel Fauré",
-        "work": "Violin Sonata No. 1 in A Op. 13"
-      }
-    ],
-    "periods": [
-      "late-romantic"
-    ],
-    "formats": [
-      "chamber"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202611301300",
-    "price": "£16 – £18",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202611301930",
-    "title": "Harold López-Nussa piano; Melissa Hie percussion; Thibaud Soulas double bass",
-    "subtitle": "Roots in Motion: Chamber dialogues for piano, African percussion &amp; double bass",
-    "venue": "Wigmore Hall",
-    "date": "2026-11-30",
-    "time": "19:30",
-    "performers": [],
-    "programme": [],
-    "periods": [],
-    "formats": [],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202611301930",
-    "price": "£18 – £40",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612011300",
-    "title": "Fibonacci Quartet",
-    "subtitle": "Debussy and Haydn",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-01",
-    "time": "13:00",
-    "performers": [
-      "Fibonacci Quartet"
-    ],
-    "programme": [
-      {
-        "composer": "Joseph Haydn",
-        "work": "String Quartet in D Op. 64 No. 5 'The Lark'"
-      },
-      {
-        "composer": "Claude Debussy",
-        "work": "String Quartet in G minor Op. 10"
-      }
-    ],
-    "periods": [
-      "classical",
-      "impressionist"
-    ],
-    "formats": [
-      "string-quartet"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612011300",
-    "price": "£16 – £18",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612011930",
-    "title": "Benjamin Grosvenor piano",
-    "subtitle": "Beethoven, Chopin, Gubaidulina, Liszt and Skryabin",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-01",
-    "time": "19:30",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Sofia Gubaidulina",
-        "work": "Chaconne"
-      },
-      {
-        "composer": "Ludwig van Beethoven",
-        "work": "Piano Sonata No. 14 in C sharp minor Op. 27 No. 2 ‘Moonlight’"
-      },
-      {
-        "composer": "Aleksandr Skryabin",
-        "work": "Piano Sonata No. 2 in G sharp minor Op. 19 ‘Sonata Fantasy’"
-      },
-      {
-        "composer": "Franz Liszt",
-        "work": "Tre sonetti del Petrarca S158"
-      },
-      {
-        "composer": "Fryderyk Chopin",
-        "work": "Piano Sonata No. 2 in B flat minor Op. 35 ‘Funeral March’"
-      }
-    ],
-    "periods": [
-      "romantic"
-    ],
-    "formats": [],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612011930",
-    "price": "£18 – £40",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612021930",
-    "title": "The English Concert; Trevor Pinnock director, harpsichord; Nicolas Altstaedt cello",
-    "subtitle": "Trevor Pinnock’s 80th birthday",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-02",
-    "time": "19:30",
-    "performers": [
-      "The English Concert"
-    ],
-    "programme": [
-      {
-        "composer": "Johann Sebastian Bach",
-        "work": "Orchestral Suite No. 1 in C BWV1066"
-      },
-      {
-        "composer": "Carl Philipp Emanuel Bach",
-        "work": "Cello Concerto in A minor H432"
-      },
-      {
-        "composer": "Carl Philipp Emanuel Bach",
-        "work": "Symphony in G H657"
-      },
-      {
-        "composer": "Johann Sebastian Bach",
-        "work": "Orchestral Suite No. 3 in D BWV1068"
-      }
-    ],
-    "periods": [
-      "baroque"
-    ],
-    "formats": [
-      "early-music"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612021930",
-    "price": "£18 – £50",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612031300",
-    "title": "Britten Oboe Quartet",
-    "subtitle": "Britten, Huw Watkins, Jacqueline Shave and Mozart",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-03",
-    "time": "13:00",
-    "performers": [
-      "Britten Oboe Quartet"
-    ],
-    "programme": [
-      {
-        "composer": "Benjamin Britten",
-        "work": "Phantasy Quartet in F minor for oboe and string trio Op. 2"
-      },
-      {
-        "composer": "Huw Watkins",
-        "work": "Oboe Quartet"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " III. Drifting"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " IV. Boyhood"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " V. Teenage"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " VI. First Love"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " VII. A Wedding"
-      },
-      {
-        "composer": "Jacqueline Shave",
-        "work": " VIII. At Rest"
-      }
-    ],
-    "periods": [
-      "classical",
-      "modern"
-    ],
-    "formats": [
-      "chamber"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612031300",
-    "price": "£20",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612031930",
-    "title": "O/Modernt Chamber Orchestra; Hugo Ticciati violin, director; Cyrille Dubois tenor; Ema Nikolovska mezzo-soprano; Annemarie Federle horn",
-    "subtitle": "Britten and Nico Muhly",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-03",
-    "time": "19:30",
-    "performers": [
-      "O/Modernt Chamber Orchestra"
-    ],
-    "programme": [
-      {
-        "composer": "Benjamin Britten",
-        "work": "Serenade for tenor, horn and strings Op. 31"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "Phaedra Op. 93"
-      },
-      {
-        "composer": "Nico Muhly",
-        "work": "An Archive in Three Parts"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "Les Illuminations Op. 18"
-      }
-    ],
-    "periods": [
-      "modern"
-    ],
-    "formats": [
-      "song-recital",
-      "chamber"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612031930",
-    "price": "£18 – £50",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612041300",
-    "title": "Robin Tritschler tenor; Malcolm Martineau piano; Philip Higham cello",
-    "subtitle": "Selections from Songs for Peter Pears",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-04",
-    "time": "13:00",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Geoffrey Bush",
-        "work": "No. 1 Aries: The Ram"
-      },
-      {
-        "composer": "Geoffrey Bush",
-        "work": "No. 2 Gemini: The Twins"
-      },
-      {
-        "composer": "Geoffrey Bush",
-        "work": "No. 3 Taurus: The Bull"
-      },
-      {
-        "composer": "Geoffrey Bush",
-        "work": "No. 4 Cancer: The Crab"
-      },
-      {
-        "composer": "Lennox Berkeley",
-        "work": "He would not stay for me"
-      },
-      {
-        "composer": "Lennox Berkeley",
-        "work": "Look not in my eyes"
-      },
-      {
-        "composer": "Lennox Berkeley",
-        "work": "Because I liked you better"
-      },
-      {
-        "composer": "Geoffrey Bush",
-        "work": "No. 5 Leo: The Lion"
-      }
-    ],
-    "periods": [
-      "modern"
-    ],
-    "formats": [
-      "song-recital"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612041300",
-    "price": "£20",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612041930",
-    "title": "Leonkoro Quartet; Zeb Soanes speaker",
-    "subtitle": "Britten and Purcell",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-04",
-    "time": "19:30",
-    "performers": [
-      "Leonkoro Quartet — Associate Artist"
-    ],
-    "programme": [
-      {
-        "composer": "Henry Purcell",
-        "work": "Fantasia a4 No. 6 in F Z737"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "String Quartet No. 2 in C Op. 36"
-      },
-      {
-        "composer": "Henry Purcell",
-        "work": "Fantasia a4 No. 10 in E minor Z741"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "String Quartet No. 3 Op. 94"
-      }
-    ],
-    "periods": [
-      "modern",
-      "baroque"
-    ],
-    "formats": [
-      "string-quartet"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612041930",
-    "price": "£18 – £40",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612051300",
-    "title": "Philip Higham cello",
-    "subtitle": "Britten Cello Suites",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-05",
-    "time": "13:00",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Benjamin Britten",
-        "work": "Cello Suite No. 1 Op. 72"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "Cello Suite No. 3 Op. 87"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "Cello Suite No. 2 Op. 80"
-      }
-    ],
-    "periods": [
-      "modern"
-    ],
-    "formats": [
-      "chamber"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612051300",
-    "price": "£20",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612051930",
-    "title": "Viktoria Mullova violin; Alasdair Beatson fortepiano",
-    "subtitle": "Beethoven",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-05",
-    "time": "19:30",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Ludwig van Beethoven",
-        "work": "Violin Sonata No. 4 in A minor Op. 23"
-      },
-      {
-        "composer": "Ludwig van Beethoven",
-        "work": "Violin Sonata No. 2 in A Op. 12 No. 2"
-      },
-      {
-        "composer": "Ludwig van Beethoven",
-        "work": "Violin Sonata No. 9 in A Op. 47 ‘Kreutzer’"
-      }
-    ],
-    "periods": [
-      "romantic"
-    ],
-    "formats": [
-      "chamber"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612051930",
-    "price": "£18 – £40",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612061130",
-    "title": "Arcadia Quartet",
-    "subtitle": "Beethoven and Britten",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-06",
-    "time": "11:30",
-    "performers": [
-      "Arcadia Quartet"
-    ],
-    "programme": [
-      {
-        "composer": "Ludwig van Beethoven",
-        "work": "String Quartet No. 1 in F Op. 18 No. 1"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "String Quartet No. 1 in D Op. 25"
-      }
-    ],
-    "periods": [
-      "romantic",
-      "modern"
-    ],
-    "formats": [
-      "string-quartet"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612061130",
-    "price": "£16 – £18",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612061500",
-    "title": "Laurence Kilsby tenor; Toby Spence tenor; James Newby baritone; James Baillieu piano",
-    "subtitle": "Britten Song Cycles",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-06",
-    "time": "15:00",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Benjamin Britten",
-        "work": "Who are these Children? Op. 84"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "Songs and Proverbs of William Blake Op. 74"
-      },
-      {
-        "composer": "Benjamin Britten",
-        "work": "On This Island Op. 11"
-      }
-    ],
-    "periods": [
-      "modern"
-    ],
-    "formats": [
-      "song-recital"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612061500",
-    "price": "£20",
-    "highlight": ""
-  },
-  {
-    "id": "wh-202612061930",
-    "title": "Magdalena Kožená mezzo-soprano; Malcolm Martineau piano",
-    "subtitle": "Dvořák, Janáček, Schoenberg and Wolf",
-    "venue": "Wigmore Hall",
-    "date": "2026-12-06",
-    "time": "19:30",
-    "performers": [],
-    "programme": [
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 16 Stálost"
-      },
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 19 Pérečko"
-      },
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 38 Loucení"
-      },
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 5 Obrázek milého"
-      },
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 21 Tíha"
-      },
-      {
-        "composer": "Leoš Janáček",
-        "work": "No. 37 Lavečka"
-      },
-      {
-        "composer": "Hugo Wolf",
-        "work": " Begegnung"
-      },
-      {
-        "composer": "Hugo Wolf",
-        "work": " Neue Liebe"
-      }
-    ],
-    "periods": [
-      "romantic",
-      "modern"
-    ],
-    "formats": [
-      "song-recital"
-    ],
-    "moods": [],
-    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612061930",
-    "price": "£18 – £50",
-    "highlight": ""
-  },
-  {
     "id": "wh-202612071300",
     "title": "Leonore Piano Trio; Lawrence Power viola",
     "subtitle": "Suk and Walton",
@@ -597,8 +64,8 @@
       "baroque"
     ],
     "formats": [
-      "chamber",
-      "early-music"
+      "early-music",
+      "chamber"
     ],
     "moods": [],
     "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202612071930",
@@ -785,7 +252,7 @@
       },
       {
         "composer": "Richard Rodney Bennett",
-        "work": " The seasons of his mercies"
+        "work": "The Seasons of His Mercies"
       },
       {
         "composer": "Joby Talbot",
@@ -825,7 +292,7 @@
   },
   {
     "id": "wh-202612121300",
-    "title": "Janine Jansen violin; Alexandre Kantorow piano",
+    "title": "Cancelled: Janine Jansen violin; Alexandre Kantorow piano",
     "subtitle": "Beethoven, Debussy and Franck",
     "venue": "Wigmore Hall",
     "date": "2026-12-12",
@@ -846,9 +313,9 @@
       }
     ],
     "periods": [
-      "romantic",
+      "late-romantic",
       "impressionist",
-      "late-romantic"
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -904,9 +371,9 @@
       }
     ],
     "periods": [
-      "romantic",
+      "late-romantic",
       "classical",
-      "late-romantic"
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -940,8 +407,8 @@
     ],
     "periods": [
       "classical",
-      "late-romantic",
-      "romantic"
+      "romantic",
+      "late-romantic"
     ],
     "formats": [
       "chamber"
@@ -1115,10 +582,10 @@
       }
     ],
     "periods": [
-      "romantic",
-      "classical",
       "late-romantic",
-      "baroque"
+      "classical",
+      "baroque",
+      "romantic"
     ],
     "formats": [],
     "moods": [],
@@ -1325,9 +792,9 @@
       }
     ],
     "periods": [
-      "romantic",
+      "late-romantic",
       "impressionist",
-      "late-romantic"
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -2147,8 +1614,8 @@
       }
     ],
     "periods": [
-      "romantic",
       "late-romantic",
+      "romantic",
       "modern"
     ],
     "formats": [
@@ -2247,8 +1714,8 @@
         "work": "Coca Quintucha"
       },
       {
-        "composer": "Eugenio  Inchausti",
-        "work": "Cuando muere el angelito"
+        "composer": "Cuti Carabajal",
+        "work": "La Sachapera"
       },
       {
         "composer": "Andrés Chazarreta",
@@ -2447,8 +1914,8 @@
       }
     ],
     "periods": [
-      "modern",
-      "baroque"
+      "baroque",
+      "modern"
     ],
     "formats": [
       "chamber"
@@ -2523,8 +1990,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "late-romantic"
+      "late-romantic",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -2573,8 +2040,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "baroque"
+      "baroque",
+      "romantic"
     ],
     "formats": [],
     "moods": [],
@@ -2679,8 +2146,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "classical"
+      "classical",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -2807,8 +2274,8 @@
       }
     ],
     "periods": [
-      "contemporary",
-      "baroque"
+      "baroque",
+      "contemporary"
     ],
     "formats": [
       "song-recital"
@@ -2900,8 +2367,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "late-romantic"
+      "late-romantic",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -2977,8 +2444,8 @@
       }
     ],
     "periods": [
-      "modern",
-      "baroque"
+      "baroque",
+      "modern"
     ],
     "formats": [
       "song-recital"
@@ -3033,9 +2500,9 @@
       }
     ],
     "periods": [
-      "romantic",
       "late-romantic",
-      "baroque"
+      "baroque",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -3232,8 +2699,8 @@
     ],
     "periods": [
       "classical",
-      "modern",
-      "romantic"
+      "romantic",
+      "modern"
     ],
     "formats": [
       "string-quartet"
@@ -3438,8 +2905,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "late-romantic"
+      "late-romantic",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -3520,8 +2987,8 @@
       }
     ],
     "periods": [
-      "romantic",
       "late-romantic",
+      "romantic",
       "modern"
     ],
     "formats": [
@@ -3957,8 +3424,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "contemporary"
+      "contemporary",
+      "romantic"
     ],
     "formats": [
       "chamber"
@@ -4203,8 +3670,8 @@
     ],
     "periods": [
       "impressionist",
-      "modern",
-      "baroque"
+      "baroque",
+      "modern"
     ],
     "formats": [],
     "moods": [],
@@ -4641,8 +4108,8 @@
   },
   {
     "id": "wh-202702071500",
-    "title": "Dame Rosalind Savill Memorial Concert",
-    "subtitle": "Beethoven and Felix Mendelssohn",
+    "title": "Quatuor Ébène",
+    "subtitle": "Dame Rosalind Savill Memorial Concert",
     "venue": "Wigmore Hall",
     "date": "2027-02-07",
     "time": "15:00",
@@ -4863,11 +4330,11 @@
       },
       {
         "composer": "Anon",
-        "work": "Galliarda la Traditora"
+        "work": "Galliard La Traditora"
       },
       {
         "composer": "Anon",
-        "work": "El Todescho"
+        "work": "Pavana El Todescho"
       },
       {
         "composer": "Anon",
@@ -4887,7 +4354,7 @@
       },
       {
         "composer": "Gioseffo Guami",
-        "work": "Canzon a4 sopra ‘La Battaglia’"
+        "work": "Canzon 4 Sopra <em>La Battaglia</em>"
       }
     ],
     "periods": [],
@@ -4955,11 +4422,11 @@
       },
       {
         "composer": "Anon",
-        "work": "Galliarda la Traditora"
+        "work": "Galliard La Traditora"
       },
       {
         "composer": "Anon",
-        "work": "El Todescho"
+        "work": "Pavana El Todescho"
       },
       {
         "composer": "Anon",
@@ -4979,7 +4446,7 @@
       },
       {
         "composer": "Gioseffo Guami",
-        "work": "Canzon a4 sopra ‘La Battaglia’"
+        "work": "Canzon 4 Sopra <em>La Battaglia</em>"
       }
     ],
     "periods": [],
@@ -5050,10 +4517,10 @@
       }
     ],
     "periods": [
-      "romantic",
       "late-romantic",
-      "modern",
-      "baroque"
+      "baroque",
+      "romantic",
+      "modern"
     ],
     "formats": [
       "song-recital"
@@ -5246,8 +4713,8 @@
       "romantic"
     ],
     "formats": [
-      "chamber",
-      "string-quartet"
+      "string-quartet",
+      "chamber"
     ],
     "moods": [],
     "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202702141130",
@@ -5493,12 +4960,12 @@
     ],
     "periods": [
       "classical",
-      "modern",
-      "romantic"
+      "romantic",
+      "modern"
     ],
     "formats": [
-      "chamber",
-      "string-quartet"
+      "string-quartet",
+      "chamber"
     ],
     "moods": [],
     "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202702171930",
@@ -5531,8 +4998,8 @@
     ],
     "periods": [
       "classical",
-      "modern",
-      "romantic"
+      "romantic",
+      "modern"
     ],
     "formats": [
       "string-quartet"
@@ -5836,8 +5303,8 @@
       }
     ],
     "periods": [
-      "romantic",
       "late-romantic",
+      "romantic",
       "modern"
     ],
     "formats": [],
@@ -5910,8 +5377,8 @@
       }
     ],
     "periods": [
-      "impressionist",
-      "late-romantic"
+      "late-romantic",
+      "impressionist"
     ],
     "formats": [
       "chamber"
@@ -6091,8 +5558,8 @@
       }
     ],
     "periods": [
-      "romantic",
-      "baroque"
+      "baroque",
+      "romantic"
     ],
     "formats": [],
     "moods": [],
@@ -6177,6 +5644,600 @@
     ],
     "moods": [],
     "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202702281930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703011300",
+    "title": "Alexander Gavrylyuk piano",
+    "subtitle": "Mozart, Prokofiev and R Schumann",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-01",
+    "time": "13:00",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Wolfgang Amadeus Mozart",
+        "work": "Rondo in D K485"
+      },
+      {
+        "composer": "Robert Schumann",
+        "work": "Kinderszenen Op. 15"
+      },
+      {
+        "composer": "Sergey Prokofiev",
+        "work": "Piano Sonata No. 7 in B flat Op. 83"
+      }
+    ],
+    "periods": [
+      "classical",
+      "romantic",
+      "modern"
+    ],
+    "formats": [],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703011300",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703011930",
+    "title": "Viktoria Mullova violin; Alasdair Beatson fortepiano",
+    "subtitle": "Beethoven",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-01",
+    "time": "19:30",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Ludwig van Beethoven",
+        "work": "Violin Sonata No. 1 in D Op. 12 No. 1"
+      },
+      {
+        "composer": "Ludwig van Beethoven",
+        "work": "Violin Sonata No. 5 in F Op. 24 ‘Spring’"
+      },
+      {
+        "composer": "Ludwig van Beethoven",
+        "work": "Violin Sonata No. 10 in G Op. 96"
+      }
+    ],
+    "periods": [
+      "romantic"
+    ],
+    "formats": [
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703011930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703021300",
+    "title": "Matteo Cimatti violin; Francesco Granata piano",
+    "subtitle": "Arthur Keegan, Brahms, Messiaen and Ravel",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-02",
+    "time": "13:00",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Johannes Brahms",
+        "work": "Violin Sonata No. 1 in G Op. 78"
+      },
+      {
+        "composer": "Arthur Keegan",
+        "work": "YCAT Composer Fellow commission"
+      },
+      {
+        "composer": "Olivier Messiaen",
+        "work": "Theme and Variations"
+      },
+      {
+        "composer": "Maurice Ravel",
+        "work": "Violin Sonata No. 2 in G"
+      }
+    ],
+    "periods": [
+      "impressionist",
+      "romantic"
+    ],
+    "formats": [
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703021300",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703021930",
+    "title": "Inon Barnatan piano",
+    "subtitle": "Barber, Chopin, Field, Szymanowski and Thomas Adès",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-02",
+    "time": "19:30",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Fryderyk Chopin",
+        "work": "Ballade No. 1 in G minor Op. 23"
+      },
+      {
+        "composer": "John Field",
+        "work": "Nocturne No. 2 in C minor"
+      },
+      {
+        "composer": "John Field",
+        "work": "Nocturne No. 12 in E"
+      },
+      {
+        "composer": "John Field",
+        "work": "Nocturne No. 7 in C"
+      },
+      {
+        "composer": "Samuel Barber",
+        "work": "Nocturne (Homage to John Field) Op. 33"
+      },
+      {
+        "composer": "Fryderyk Chopin",
+        "work": "Ballade No. 3 in A flat Op. 47"
+      },
+      {
+        "composer": "Fryderyk Chopin",
+        "work": "Ballade No. 2 in F Op. 38"
+      },
+      {
+        "composer": "Karol Szymanowski",
+        "work": "I. Sostenuto – Molto rubato"
+      }
+    ],
+    "periods": [
+      "contemporary",
+      "romantic"
+    ],
+    "formats": [],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703021930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703031300",
+    "title": "Continuum; Harry Guthrie director",
+    "subtitle": "Joanna Forbes L’Estrange, Ben Parry and more",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-03",
+    "time": "13:00",
+    "performers": [
+      "Continuum"
+    ],
+    "programme": [
+      {
+        "composer": "Benjamin Britten",
+        "work": "A Hymn to the Virgin"
+      },
+      {
+        "composer": "Henry Purcell",
+        "work": "Hear my prayer, O Lord Z15"
+      },
+      {
+        "composer": "Imogen Holst",
+        "work": "A Hymne to Christ"
+      },
+      {
+        "composer": "Maurice Ravel",
+        "work": "3 Chansons"
+      },
+      {
+        "composer": "Benjamin Britten",
+        "work": "Five Flower Songs Op. 47"
+      },
+      {
+        "composer": "Joanna Forbes L’Estrange",
+        "work": "Like a rose"
+      },
+      {
+        "composer": "Benjamin Britten",
+        "work": "A.M.D.G."
+      },
+      {
+        "composer": "Frank Bridge",
+        "work": "Music, when soft voices die"
+      }
+    ],
+    "periods": [
+      "impressionist",
+      "baroque",
+      "modern"
+    ],
+    "formats": [
+      "song-recital",
+      "choral"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703031300",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703031930",
+    "title": "Huw Montague Rendall baritone; Carrie-Ann Matheson piano",
+    "subtitle": "The untrodden path",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-03",
+    "time": "19:30",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Ralph Vaughan Williams",
+        "work": "Songs of Travel"
+      },
+      {
+        "composer": "Jonathan Dove",
+        "work": "Three Love Songs"
+      },
+      {
+        "composer": "Arnold Schoenberg",
+        "work": "4 Lieder Op. 2"
+      },
+      {
+        "composer": "Gustav Mahler",
+        "work": "Lieder eines fahrenden Gesellen"
+      }
+    ],
+    "periods": [
+      "late-romantic",
+      "modern"
+    ],
+    "formats": [
+      "song-recital"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703031930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703041930",
+    "title": "Thomas Adès piano; Members of the Hallé Orchestra; Sean Shibe guitar; Anna Dennis soprano",
+    "subtitle": "Thomas Adès, Berg, Falla, Stravinsky and more",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-04",
+    "time": "19:30",
+    "performers": [
+      "Members of the Hallé Orchestra"
+    ],
+    "programme": [
+      {
+        "composer": "Gerald Barry",
+        "work": "Low"
+      },
+      {
+        "composer": "Igor Stravinsky",
+        "work": "Three Songs from William Shakespeare"
+      },
+      {
+        "composer": "Thomas Adès",
+        "work": "Suite from ‘The Tempest’"
+      },
+      {
+        "composer": "Francisco Coll",
+        "work": "Turia"
+      },
+      {
+        "composer": "Alban Berg",
+        "work": "Vier Stücke Op. 5"
+      },
+      {
+        "composer": "Thomas Adès",
+        "work": "Court Studies from ‘The Tempest’"
+      },
+      {
+        "composer": "Maurice Ravel",
+        "work": "3 Chansons madécasses"
+      },
+      {
+        "composer": "Manuel de Falla",
+        "work": "Harpsichord Concerto"
+      }
+    ],
+    "periods": [
+      "impressionist",
+      "contemporary",
+      "modern"
+    ],
+    "formats": [
+      "song-recital",
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703041930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703051300",
+    "title": "Renée Fleming soprano; Inon Barnatan piano; Alan Gilbert violin, conductor; Soloists of the LPO; Nicholas Daniel oboe; Martin Fröst clarinet; Jonathan Swensen cello; Schumann Quartet",
+    "subtitle": "Messiaen and Strauss",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-05",
+    "time": "13:00",
+    "performers": [
+      "Soloists of the London Philharmonic Orchestra",
+      "Schumann Quartet"
+    ],
+    "programme": [
+      {
+        "composer": "Olivier Messiaen",
+        "work": "Quatuor pour la fin du temps"
+      },
+      {
+        "composer": "Richard Strauss",
+        "work": "4 Last Songs"
+      }
+    ],
+    "periods": [
+      "late-romantic",
+      "romantic"
+    ],
+    "formats": [
+      "song-recital",
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703051300",
+    "price": "£18 – £75",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703051930",
+    "title": "Yeol Eum Son piano",
+    "subtitle": "Beethoven, Bendel, Bizet and more",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-05",
+    "time": "19:30",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Georges Bizet",
+        "work": "Variations chromatiques de concert"
+      },
+      {
+        "composer": "Franz Bendel",
+        "work": "Improvisation on the Wiegenlied by Johannes Brahms Op. 141"
+      },
+      {
+        "composer": "Pyotr Ilyich Tchaikovsky",
+        "work": "Romance in F minor Op. 5"
+      },
+      {
+        "composer": "Pauline Viardot",
+        "work": "Mazourke"
+      },
+      {
+        "composer": "Franz Liszt",
+        "work": "Am stillen Herd aus den <em>Meistersingern</em> S448"
+      },
+      {
+        "composer": "Ludwig van Beethoven",
+        "work": "Piano Sonata No. 29 in B flat Op. 106 ‘Hammerklavier’"
+      }
+    ],
+    "periods": [
+      "romantic"
+    ],
+    "formats": [],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703051930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703061130",
+    "title": "JACK Quartet",
+    "subtitle": "Barry Guy, Mark Applebaum, Nicole Lizée, Onutė Narbutaitė and Sky Macklay",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-06",
+    "time": "11:30",
+    "performers": [
+      "JACK Quartet"
+    ],
+    "programme": [
+      {
+        "composer": "Sky Macklay",
+        "work": "Vertebrae"
+      },
+      {
+        "composer": "Nicole Lizée",
+        "work": "Darkness is Not Well Lit"
+      },
+      {
+        "composer": "Barry Guy",
+        "work": "what is the word"
+      },
+      {
+        "composer": "Onutė Narbutaitė",
+        "work": "just strings and a light wind above them"
+      },
+      {
+        "composer": "Mark Applebaum",
+        "work": "Flashlight"
+      }
+    ],
+    "periods": [],
+    "formats": [
+      "string-quartet"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703061130",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703061500",
+    "title": "JACK Quartet",
+    "subtitle": "Austin Wulliman and Christopher Otto",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-06",
+    "time": "15:00",
+    "performers": [
+      "JACK Quartet"
+    ],
+    "programme": [
+      {
+        "composer": "Christopher Otto",
+        "work": "Cascade Quartet"
+      },
+      {
+        "composer": "Austin Wulliman",
+        "work": "Lost One"
+      },
+      {
+        "composer": "Austin Wulliman",
+        "work": "Escape Rites"
+      },
+      {
+        "composer": "Christopher Otto",
+        "work": "3x4x5x7+Loblied (with tape)"
+      }
+    ],
+    "periods": [],
+    "formats": [
+      "string-quartet"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703061500",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703061930",
+    "title": "JACK Quartet",
+    "subtitle": "Gabriella Smith, Georg Friedrich Haas, Juri Seo, Philip Glass and Tristan Perich",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-06",
+    "time": "19:30",
+    "performers": [
+      "JACK Quartet"
+    ],
+    "programme": [
+      {
+        "composer": "Georg Friedrich Haas",
+        "work": "String Quartet No. 8"
+      },
+      {
+        "composer": "Philip Glass",
+        "work": "String Quartet No. 4 ‘Buczak’"
+      },
+      {
+        "composer": "Juri Seo",
+        "work": "New quartet"
+      },
+      {
+        "composer": "Gabriella Smith",
+        "work": "Aegolius"
+      },
+      {
+        "composer": "Tristan Perich",
+        "work": "A Series of Short Works, Open-Ended, Somewhat Optimistic"
+      }
+    ],
+    "periods": [
+      "contemporary"
+    ],
+    "formats": [
+      "string-quartet"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703061930",
+    "price": "£18 – £45",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703071130",
+    "title": "Trio Concept",
+    "subtitle": "Dvořák and Weinberg",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-07",
+    "time": "11:30",
+    "performers": [
+      "Trio Concept"
+    ],
+    "programme": [
+      {
+        "composer": "Antonín Dvořák",
+        "work": "Piano Trio No. 4 in E minor Op. 90 ‘Dumky’"
+      },
+      {
+        "composer": "Mieczysław Weinberg",
+        "work": "Piano Trio Op. 24"
+      }
+    ],
+    "periods": [
+      "romantic",
+      "modern"
+    ],
+    "formats": [
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703071130",
+    "price": "£18 – £20",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703071500",
+    "title": "Imagine Series",
+    "subtitle": "",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-07",
+    "time": "15:00",
+    "performers": [],
+    "programme": [],
+    "periods": [],
+    "formats": [],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703071500",
+    "price": "£5",
+    "highlight": ""
+  },
+  {
+    "id": "wh-202703071930",
+    "title": "Leila Josefowicz violin; John Novacek piano",
+    "subtitle": "Colin Matthews, Janáček, John Adams and Stravinsky",
+    "venue": "Wigmore Hall",
+    "date": "2027-03-07",
+    "time": "19:30",
+    "performers": [],
+    "programme": [
+      {
+        "composer": "Leoš Janáček",
+        "work": "Violin Sonata"
+      },
+      {
+        "composer": "Colin Matthews",
+        "work": "Paraphrases"
+      },
+      {
+        "composer": "Igor Stravinsky",
+        "work": "Duo concertant"
+      },
+      {
+        "composer": "John Adams",
+        "work": "Road Movies"
+      }
+    ],
+    "periods": [
+      "contemporary",
+      "modern"
+    ],
+    "formats": [
+      "chamber"
+    ],
+    "moods": [],
+    "ticketUrl": "https://wigmore-hall.org.uk/whats-on/202703071930",
     "price": "£18 – £45",
     "highlight": ""
   }
